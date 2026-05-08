@@ -1,9 +1,6 @@
 """
 Patrón de Diseño: PROTOTYPE
 Categoría: Creacional
-
-Permite crear nuevos objetos clonando un prototipo existente,
-en lugar de construirlos desde cero.
 """
 
 import copy

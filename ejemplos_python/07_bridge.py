@@ -1,10 +1,6 @@
 """
 Patrón de Diseño: BRIDGE
 Categoría: Estructural
-
-Desacopla una abstracción de su implementación, de modo que ambas
-puedan variar de forma independiente. Evita la "explosión combinatoria"
-de subclases.
 """
 
 from abc import ABC, abstractmethod

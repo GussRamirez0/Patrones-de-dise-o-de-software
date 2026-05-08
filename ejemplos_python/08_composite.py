@@ -1,11 +1,6 @@
 """
 Patrón de Diseño: COMPOSITE
 Categoría: Estructural
-
-Permite tratar de manera uniforme a objetos individuales (hojas) y
-a composiciones de esos objetos (compuestos). Ideal para estructuras
-en árbol como sistemas de archivos, menús anidados o jerarquías
-organizacionales.
 """
 
 from abc import ABC, abstractmethod

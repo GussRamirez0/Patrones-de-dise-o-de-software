@@ -1,9 +1,6 @@
 """
 Patrón de Diseño: FACTORY METHOD
 Categoría: Creacional
-
-Define una interfaz para crear objetos, pero permite que las subclases
-decidan qué clase concreta instanciar.
 """
 
 from abc import ABC, abstractmethod

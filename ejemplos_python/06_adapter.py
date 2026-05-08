@@ -1,10 +1,6 @@
 """
 Patrón de Diseño: ADAPTER
 Categoría: Estructural
-
-Funciona como un traductor entre dos interfaces incompatibles.
-Envuelve una clase existente para que ofrezca la interfaz que
-nuestro código espera.
 """
 
 from abc import ABC, abstractmethod

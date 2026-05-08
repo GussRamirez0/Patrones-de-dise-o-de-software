@@ -1,9 +1,6 @@
 """
 Patrón de Diseño: SINGLETON
 Categoría: Creacional
-
-Garantiza que una clase tenga una única instancia durante toda la
-ejecución del programa, y proporciona un punto global de acceso a ella.
 """
 
 

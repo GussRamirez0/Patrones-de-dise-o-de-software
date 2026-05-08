@@ -1,12 +1,6 @@
 """
 Patrón de Diseño: ABSTRACT FACTORY
 Categoría: Creacional
-
-Proporciona una interfaz para crear familias completas de objetos
-relacionados sin especificar las clases concretas.
-
-NOTA: El enunciado decía "Abstract Builder", pero ese patrón no existe en
-el catálogo GoF. El nombre correcto es Abstract Factory.
 """
 
 from abc import ABC, abstractmethod

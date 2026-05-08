@@ -1,9 +1,6 @@
 """
 Patrón de Diseño: BUILDER
 Categoría: Creacional
-
-Construye objetos complejos paso a paso, separando la construcción
-del objeto de su representación final.
 """
 
 
